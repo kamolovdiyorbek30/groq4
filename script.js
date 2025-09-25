@@ -5,7 +5,7 @@ async function getDataFromAi(prompt) {
     let request = await fetch("https://openrouter.ai/api/v1/chat/completions", {
         method: "POST",
         headers: {
-            "Authorization": "Bearer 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",
+            "Authorization": "Bearer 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",
             "Content-Type": "application/json"
         },
         body: JSON.stringify({
@@ -44,3 +44,4 @@ input.addEventListener("keydown", async (e) => {
         }, 10);
     }
 });
+
